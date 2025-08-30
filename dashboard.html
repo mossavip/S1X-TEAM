@@ -1,0 +1,255 @@
+{% extends "base.html" %}
+
+{% block title %}لوحة التحكم - S1X TEAM{% endblock %}
+
+{% block content %}
+<div class="dashboard-container py-5">
+    <div class="container">
+        <!-- Header -->
+        <div class="row mb-5">
+            <div class="col-12 text-center">
+                <h1 class="display-4 fw-bold text-primary mb-3">هذا الموقع من تطوير S1X TEAM</h1>
+                <p class="lead text-muted">مرحباً بك في لوحة التحكم الخاصة بفريق S1X TEAM</p>
+            </div>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="row g-4 justify-content-center">
+            <!-- Feature 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h5 class="card-title">استخدام البوت داخل اللعبة</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=1) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">تفعيل</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Feature 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h5 class="card-title">إزالة من القائمة السوداء</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=2) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100">تنظيف</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-user-times"></i>
+                        </div>
+                        <h5 class="card-title">إضافة إلى القائمة السوداء</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=3) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-danger w-100">حظر</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-ban"></i>
+                        </div>
+                        <h5 class="card-title">مقبرة بان رسائل ومايك</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=4) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-warning w-100">حظر</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Feature 5 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h5 class="card-title">تختيم زوار الاعب</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=5) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-secondary w-100">إنهاء</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-cat"></i>
+                        </div>
+                        <h5 class="card-title">اسم الحيوان الأليف</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=6) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-info w-100">عرض</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 7 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h5 class="card-title">إزالة البوت</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=7) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-danger w-100">حذف</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Feature 8 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <h5 class="card-title">بايو الاعب</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=8) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-info w-100">عرض</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 9 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-skull"></i>
+                        </div>
+                        <h5 class="card-title">وضع مقبرة للاعب</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=9) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-dark w-100">تفعيل</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 10 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h5 class="card-title">إضافة عناصر نادرة إلى الحساب</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=10) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="acc_token" placeholder="رمز الحساب" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">إضافة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 11 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-text-width"></i>
+                        </div>
+                        <h5 class="card-title">تغيير بايو حسابك</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=11) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="acc_token" placeholder="رمز حسابك" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">تغيير</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 12 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <h5 class="card-title">جلب معلومات اللاعب</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=12) }}">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" name="uid" placeholder="معرف اللاعب" required>
+                            </div>
+                            <button type="submit" class="btn btn-info w-100">جلب المعلومات</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 13 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h5 class="card-title">مطورين الموقع</h5>
+                        <form method="POST" action="{{ url_for('handle_feature', feature_id=13) }}">
+                            <button type="submit" class="btn btn-success w-100">عرض المعلومات</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
